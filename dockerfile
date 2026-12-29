@@ -1,4 +1,4 @@
-FROM eclipse-temurin:8u514-b01-jre-ubi9-minimal
+FROM eclipse-temurin:21-jdk
 WORKDIR /app
 COPY . .
 RUN javac -d . main.java
